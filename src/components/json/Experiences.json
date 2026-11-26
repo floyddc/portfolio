@@ -3,8 +3,8 @@
         "title": "INTERNSHIP",
         "subtitle1": "• AI & Cybersecurity dev intern",
         "subtitle2": "• Cyberloop, Cesena",        
-        "description": "• Development of AI Agents for ingesting, interpreting, and classifying EDR security events.\n• Development and integration of orchestration logic with XDR APIs for automated containment execution.",
-        "date": "Sep '26 - now",
+        "description": "• Development of a RAG Engine for retrieving useful context concerning EDR security events.",
+        "date": "Sep '26 - Nov '26",
         "icon": "cyberloop.jpg"
     },
     {
