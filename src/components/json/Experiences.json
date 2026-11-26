@@ -1,19 +1,19 @@
 [
     {
-        "title": "INTERNSHIP",
-        "subtitle1": "• AI & Cybersecurity dev intern",
-        "subtitle2": "• Cyberloop, Cesena",        
-        "description": "• Development of a RAG Engine for retrieving useful context concerning EDR security events.",
-        "date": "Sep '26 - Nov '26",
-        "icon": "cyberloop.jpg"
-    },
-    {
         "title": "MASTER'S DEGREE",
         "subtitle1": "• Engineering & Computer Science",
         "subtitle2": "• University of Bologna, Cesena campus",        
-        "description": "Focus on:\n• Software Engineering\n• AI, ML and Data Mining techniques\n• Security and Cryptographic systems\n• Web Applications\n• Project Management",
+        "description": "Thesis: \n• Development of AI Agents for ingesting, interpreting, and classifying EDR security events.\n• Development and integration of orchestration logic with XDR APIs for automated containment execution.\nFocus on:\n• Cybersecurity, AI, Data Mining\n• Software Engineering, Web Apps, Project Management",
         "date": "Sep '24 - now",
         "icon": "/unibo_logo.png"
+    },
+    {
+        "title": "INTERNSHIP",
+        "subtitle1": "• AI & Cybersecurity dev intern",
+        "subtitle2": "• Cyberloop, Cesena",        
+        "description": "Developed a RAG Engine for retrieving useful context concerning EDR security events.",
+        "date": "Sep '26 - Nov '26",
+        "icon": "cyberloop.jpg"
     },
     {
         "title": "NETWORKING LESSON",
